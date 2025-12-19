@@ -40,8 +40,8 @@ class Tic_Tac_Toe():
         self.O_score = 0
         self.tie_score = 0
 
-    def mainloop(self):
-        self.window.mainloop()
+    # def mainloop(self):
+    #     self.window.mainloop()
 
     def initialize_board(self):
         for i in range(2):
